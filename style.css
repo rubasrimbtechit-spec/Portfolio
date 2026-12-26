@@ -1,0 +1,175 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f7f5ef;
+    color: #244333;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #244333;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 30px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px;
+}
+
+button {
+    background: #244333;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover, button:focus {
+    background: #b5c9a8;
+    color: #244333;
+}
+
+main {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 20px;
+}
+
+.page {
+    display: none;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000012;
+}
+
+.page.active {
+    display: block;
+}
+
+h1 {
+    color: #244333;
+    display: inline-block;
+    width: auto;
+    border-bottom: 2px solid #244333;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+h2 {
+    margin: 18px 0 12px;
+}
+
+p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.about h1 {
+    font-size: 38px;
+    letter-spacing: 2px;
+}
+
+.about img {
+    width: 200px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 5px solid #dce6d5;
+}
+
+a {
+    color: #557b56;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+ul {
+    padding-left: 25px;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #b5c9a8;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #244333;
+    color: white;
+}
+
+.project {
+    background: #f1f4ed;
+    padding: 15px 20px;
+    margin: 15px 0;
+    border-left: 4px solid #557b56;
+    border-radius: 5px;
+}
+
+.project h2 {
+    margin-top: 0;
+}
+
+footer {
+    background: #244333;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .about {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+    }
+
+    .about img {
+        width: 160px;
+        height: 190px;
+    }
+
+    .page {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+    }
+}
